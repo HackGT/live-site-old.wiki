@@ -5,7 +5,7 @@ Use blocks for:
 * Some pages with one column
 * Content like WiFi passwords, important links, and important phone numbers
 
-Here's an image of a homepage including 3 blocks (Important Information, About, and Phone Numbers)
+Here's an image of a homepage including 3 blocks (Important Information, About, and Phone Numbers):
 ![Example home page included a few blocks](https://i.imgur.com/MUIZtcV.png)
 
 ## How to make a block
