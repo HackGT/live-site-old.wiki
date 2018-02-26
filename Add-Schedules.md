@@ -81,4 +81,5 @@ For `start_datetime`, edit the date and time here so that only the events releva
 `end_datetime` is a similar format to `start_datetime`.  Note that this value is exclusive, so if you enter 15:00:00, events that start at 3:00:00 PM will not be included in the schedule.
 
 For an event to be included on the schedule, it's **start time** must be equal to or greater than `start_datetime` and less than `end_datetime`.
-# How do I use it?
+
+`title` is the page's overall title and the biggest text on the page.  It should be generic enough to cover both schedules on a page with two schedules, so for example, "Schedule" might be a good value for this.
