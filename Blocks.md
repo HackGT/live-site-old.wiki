@@ -24,7 +24,7 @@ title: Your Block Title
 1. Make or open a file in the `_event_pages` folder that uses either the `one_column` or `two_column` layout.
 2. Add the following frontmatter variables(s):
 
-**Pro-tip:** The frontmatter is the part of the file at the very top, located in between `---`
+**Pro-tip:** The frontmatter is the part of the file at the very top, located in between two sets of `---`
 * _For the `one_column` layout_:
    * Add the following to the frontmatter:
 ```yaml
