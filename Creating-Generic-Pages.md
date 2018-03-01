@@ -5,7 +5,7 @@ Generic pages are great for:
 To make a generic page:
 1. Add a Markdown file to the _event_pages directory
 2. Add and modify the frontmatter below.  Replace the parts in [brackets] with the appropriate text (but without the brackets)
-```
+```yaml
 ---
 layout: page
 title: [Your title here]
