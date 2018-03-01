@@ -1,8 +1,8 @@
-Live site schedules are defined using a public Google Calendar, which means that updating events during an event is super simple - change a calendar event and almost instantly, the new schedule will be available to all participants.
+Live site schedules are defined using a public Google Calendar, which means that updating events during an event is super simple - change a calendar event, and the new schedule is available to participants as soon as they refresh the schedule page.
 
-# What does it look like?
+# What does a schedule look like?
 
-The schedule looks a lot like a block, but the content is generated when the page is loaded.
+The schedule looks a lot like a [block](https://github.com/HackGT/live-site/wiki/Blocks), but the content is generated when the page is loaded.
 
 Schedules:
 * Fade out completed events
@@ -15,13 +15,13 @@ Sample page with two schedules:
 ![Example schedule page](https://i.imgur.com/nOYyaRi.png)
 
 
-# How do I add it?
+# How do I add a schedule?
 To create a schedule page, you'll need to complete three primary steps:
 1. Create a Google Calendar for each schedule to be included on the page
 2. Obtain an API key
-3. Add specific metadata about each calendar to the schedule page's frontmatter
+3. Add specific metadata about each calendar to the schedule page's [frontmatter](https://github.com/HackGT/live-site/wiki/Jekyll-Basics)
 
-**For best results, don't include more than 2 calendars on a single page**
+**For best results, don't include more than 2 calendars on a single page.**
 
 ## Create the Google Calendar
 1. Sign in to a Google Account whose **email address can be public** (i.e., you would be comfortable posting this email on a public contact page)
@@ -48,13 +48,13 @@ To create a schedule page, you'll need to complete three primary steps:
 10. Make a note of the API key that appears on-screen.
 11. Click **Restrict Key**.
 12. On the new screen, enter a name for this API key in the **Name** field.  For example, **HackGT Live Site**.
-13. For **Key restriction**, choose **HTTP referrers**.  Add *.hack.gt to this list, if it's not there already.
+13. For **Key restriction**, choose **HTTP referrers**.  Add `*.hack.gt` to this list, if it's not there already.
 14. That's it for this step, yay!
 
 ## Set up the live site schedule page
-1. Create a new file in the _event_pages folder, or use the example schedule.md file already there.
-2. Add the frontmatter:
-```
+1. Create a new file in the `_event_pages` folder, or use the example `schedule.md` file already there.
+2. Add the [frontmatter](https://github.com/HackGT/live-site/wiki/Jekyll-Basics):
+```yaml
 ---
 calendars:
     -
@@ -76,7 +76,7 @@ For each entry in `calendars`, the `title` will be the header of the block that 
 
 For `api_key`, paste the API key you created or obtained from the Google Developers Console earlier.
 
-For `start_datetime`, edit the date and time here so that only the events relevant to this specific event are included.  The format is year-month-dayThours:minutes:seconds-timezone, or YYYY-MM-DDThh:mm:ss-timezone, where Y is year, M is month (numerical), d is day, h is hour, m is minutes, s is seconds, and the timezone is the offset from UTC (e.g., -0500 for Eastern time).
+For `start_datetime`, edit the date and time here so that only the events relevant to this specific event are included.  The format is year-month-day`T`hours:minutes:seconds-timezone (note the `T` after the day), or YYYY-MM-DD`T`hh:mm:ss-timezone, where `Y` is year, `M` is month (numerical, with January being 1), `d` is day, `h` is hour, `m` is minutes, `s` is seconds, and the timezone is the offset from UTC (e.g., `-0500` for Eastern time).
 
 `end_datetime` is a similar format to `start_datetime`.  Note that this value is exclusive, so if you enter 15:00:00, events that start at 3:00:00 PM will not be included in the schedule.
 
