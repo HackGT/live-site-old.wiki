@@ -23,9 +23,11 @@ title: Your Block Title
 ## Adding blocks to a page
 1. Make or open a file in the `_event_pages` folder that uses either the `one_column` or `two_column` layout.
 2. Add the following frontmatter variables(s):
+
+**Pro-tip:** The frontmatter is the part of the file at the very top, located in between `---`
 * _For the `one_column` layout_:
    * Add the following to the frontmatter:
-```
+```yaml
 blocks:
   - block1.md
   - block2.md
@@ -33,9 +35,9 @@ blocks:
 
 Note: The indentation **must** be correct, or else this won't work.  There should be exactly 2 spaces because each `-`.
 
-* _For the `two_column layout:_
+* _For the `two_column` layout:_
    * Add the following to the frontmatter:
-```
+```yaml
 left_blocks:
   - block1.md
   - block2.md
