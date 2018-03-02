@@ -3,6 +3,7 @@
 Before you begin:
 
 [Jekyll Basics](https://github.com/HackGT/live-site/wiki/Jekyll-Basics)
+
 [Live Site Workflow](https://github.com/HackGT/live-site/wiki/General-Live-Site-Workflow)
 
 More about:
