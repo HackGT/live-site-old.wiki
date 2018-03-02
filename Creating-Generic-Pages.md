@@ -16,3 +16,11 @@ permalink: [If you want one]
 **title** is text displayed as the main page header as well as how the page will be identified in the navigation bar.
 
 **permalink** is an optional field.  By default, the page will be accessible at whatever.hack.gt/file_name.  That means for a file called "about.md," you would access it at whatever.hack.gt/about
+
+# Adding Images
+To add an image to a generic page, use the standard Markdown image syntax:
+```markdown
+![alt-text](/path/to/image)
+```
+
+Put your image in the `assets` folder.  Then reference it on your page using the path `/assets/image.png`.  Remember to include the leading `/`!
