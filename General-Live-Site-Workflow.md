@@ -20,6 +20,7 @@ The home page should be the first page visitors to the live site see, and it sho
 permalink: /
 ```
 so this page appears when you visit `live.event.hack.gt`
+
 3. Follow the instructions in [Blocks](https://github.com/HackGT/live-site/wiki/Blocks) to create a `two_column` layout and add information blocks to it.
 
 # Generic Pages
