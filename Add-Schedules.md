@@ -8,8 +8,8 @@ Schedules:
 * Fade out completed events
 * Separate events by day
 * Sort events by earliest day, then earliest start time, then earliest end time, then alphabetically by title
-* Can be collapsed by day
-* Always show the latest information
+* Can be collapsed by day (in theory, but not reality)
+* Always fetch the latest information when they are loaded
 
 Sample page with two schedules:
 ![Example schedule page](https://i.imgur.com/nOYyaRi.png)
