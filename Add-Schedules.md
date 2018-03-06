@@ -38,8 +38,8 @@ To create a schedule page, you'll need to complete three primary steps:
 ## Obtain an API key
 1. In order for the live site to access calendars, you'll need to create an API key.  Go to [https://console.developers.google.com/apis](https://console.developers.google.com/apis)
 2. If you haven't already, create a project for storing live-site API keys.  You don't need to create a new project for every event, however.
-3. Make sure you're in the right project and on the APIs & Services Dashboard.
-4. If this is your first time doing this for this Google Developers project, click Enable APIs and Services at the top-middle area of the screen.
+3. Make sure you're in the right project and on the **APIs & Services Dashboard**.
+4. If this is your first time doing this for this Google Developers project, click **Enable APIs and Services** at the top-middle area of the screen.
 5. Search for **calendar**
 6. Click on **Google Calendar API**
 7. If you see **Enable**, click that.  If you see **API enabled**, click **Manage**.
