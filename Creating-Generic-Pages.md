@@ -27,7 +27,7 @@ To create bold text, surround it with `**`:
 `**This text will appear bold.**`
 
 To create italicized text, surround it with `*`:
-`*This text is italicized.`
+`*This text is italicized.*`
 
 To create a link:
 `[link text](https://example.com)`
