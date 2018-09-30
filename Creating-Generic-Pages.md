@@ -38,7 +38,6 @@ To use code styling:
 ```
 `This is inline code styling.`
 ```
-On a real page, you can leave out the `\`
 
 # Adding Images
 To add an image to a generic page, use the standard Markdown image syntax:
