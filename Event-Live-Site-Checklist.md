@@ -11,4 +11,5 @@ When you're creating a live site for an event, there's a lot of little things th
 - [ ] Create OneSignal integration and update `oneSignalAppId` in `_config.yml`
 - [ ] Setup Google Calendar(s) for your event schedule(s) and add your API key and calendar ID(s)
 - [ ] If you want to use the feedback form (appears in the footer), set the `url`, `form_id`, and `feedback` variables in `_config.yml`
+- [ ] For larger events, have people test the site on various platforms (Android, iOS, Mac, Windows, Linux), devices (phone, laptop), and browsers (Chrome, Firefox, Edge, Safari)
 - [ ] Deploy the site (if HackGT, in Biodomes)
